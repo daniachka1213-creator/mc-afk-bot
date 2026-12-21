@@ -7,10 +7,10 @@ app.listen(process.env.PORT || 3000);
 
 function createBot() {
   const bot = mineflayer.createBot({
-    host: 'play.zevysmp.pp.ua', // Без порту! Наприклад: https://example.com
-    port: 12458,                 // Вкажіть порт вашого сервера
-    username: 'AFK_Bot',         // Нікнейм бота
-    version: '26.2'            // Версія Minecraft вашого сервера
+    host: '5.180.82.221',
+    port: 12458,
+    username: 'AFK_Bot',
+    version: '1.21.11'
   });
 
   bot.on('spawn', () => {
